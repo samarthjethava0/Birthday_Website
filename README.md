@@ -4,7 +4,7 @@
 
 ## A Happy Birthday animation design in CSS3, HTML5.
 
-URL: http://tiny.cc/brthday-web
+URL: https://samarthjethava0.github.io/Birthday_Website/
 
 Technology Used: HTML5 CSS3 jQuery
 
