@@ -10,9 +10,9 @@ If this project made your celebration a little more special, consider giving it 
 
 ## Built With
 
-- HTML5
+- JavaScript 
 - CSS3
-- jQuery
+- HTML5
 
 ---
 
