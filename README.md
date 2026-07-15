@@ -16,7 +16,7 @@ If this project made your celebration a little more special, consider giving it 
 
 ---
 
-## What's New in v2.0
+## What's New
 
 - Reorganized project structure (files, assets, CSS, JS) for better clarity
 - Added a photo album to showcase memories with your loved one
