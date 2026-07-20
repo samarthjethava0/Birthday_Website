@@ -2,7 +2,7 @@
 
 A beautiful, animated birthday celebration website built with JavaScript,CSS3, and HTML5. Complete with a personal photo album to celebrate your loved one in style.
 
-**Live Demo:** https://samarthjethava0.github.io/Birthday_Website/
+**Live Demo:** https://samarthjethava0.github.io/Code_Your_Birthday
 
 If this project made your celebration a little more special, consider giving it a star. it really helps!
 
